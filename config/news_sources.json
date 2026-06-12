@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Министерство финансов РК",
+    "url": "https://www.gov.kz/memleket/entities/minfin/press/news",
+    "rss": null,
+    "keywords": ["НДС", "налог", "бухгалтер", "ТОО", "ИП", "СНР", "упрощенка"],
+    "language": "ru"
+  },
+  {
+    "name": "КГД МФ РК (налоговый комитет)",
+    "url": "https://kgd.gov.kz/ru/content/novosti-0",
+    "rss": null,
+    "keywords": ["налог", "декларация", "камеральный", "проверка", "штраф"],
+    "language": "ru"
+  },
+  {
+    "name": "Zakon.kz — налоги",
+    "url": "https://www.zakon.kz/finance/nalogi/",
+    "rss": "https://www.zakon.kz/rss/",
+    "keywords": ["налог", "бухгалтер", "учет", "казахстан", "2026"],
+    "language": "ru"
+  },
+  {
+    "name": "Учет.kz",
+    "url": "https://uchet.kz/news/",
+    "rss": null,
+    "keywords": ["бухгалтерия", "налог", "отчетность", "зарплата", "1С"],
+    "language": "ru"
+  },
+  {
+    "name": "Kapital.kz — финансы",
+    "url": "https://kapital.kz/finance/",
+    "rss": "https://kapital.kz/rss/",
+    "keywords": ["налог", "бюджет", "НДС", "предприниматель"],
+    "language": "ru"
+  }
+]

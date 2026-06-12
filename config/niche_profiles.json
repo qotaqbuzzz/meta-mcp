@@ -1,0 +1,24 @@
+{
+  "accounting_kz": {
+    "display_name": "Бухгалтерия и налоги Казахстан",
+    "language": "ru",
+    "threads_user_id": "26700305032981582",
+    "threads_username": "@tax.aii",
+    "search_keywords": [
+      "налог казахстан",
+      "НДС 2026",
+      "бухгалтер РК",
+      "ТОО налог",
+      "упрощенка 2026",
+      "СНР казахстан"
+    ],
+    "carousel_theme": "teal",
+    "hashtags": "#налогиРК #бухгалтерКазахстан #НДС2026 #ТОО #ИП #taxai #бухгалтерия",
+    "brand_footer": "@tax.aii • AI-бухгалтер для РК • Сохраните пост",
+    "engagement": {
+      "min_post_score": 5,
+      "max_replies_per_run": 3,
+      "reply_tone": "helpful_expert"
+    }
+  }
+}

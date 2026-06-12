@@ -1,0 +1,5 @@
+anthropic
+pydantic>=2
+python-dotenv
+requests
+Pillow

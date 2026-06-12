@@ -1,0 +1,20 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.ruff_cache/
+.venv/
+
+# Pipeline output
+runs/
+
+# Vendored reference repo (has its own .git)
+_reference/
+
+# Local prototype artifacts
+archive/
+
+# Rendered slides (carousel_tool writes _slide_NN.jpg in cwd)
+_slide_*.jpg
